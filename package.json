@@ -1,0 +1,19 @@
+{
+  "name": "mcp-finnish-companies",
+  "version": "0.1.0",
+  "description": "MCP server for Finnish company registry (PRH / YTJ - Patent and Registration Office)",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "mcp-finnish-companies": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.1"
+  },
+  "keywords": ["mcp", "finland", "finnish", "companies", "prh", "ytj", "nordic", "business-id"],
+  "author": "robobobby",
+  "license": "MIT"
+}
